@@ -1,4 +1,4 @@
-# hasnum.studio
+# <img src="./assets/profile-mark.svg" width="42" height="42" align="middle" alt="" /> hasnum.studio
 
 Building thoughtful software.
 
