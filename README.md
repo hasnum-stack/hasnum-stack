@@ -2,10 +2,10 @@
 
 Building thoughtful software.
 
-**Frontend** · TypeScript · JavaScript · React · Ant Design · HTML · CSS
+**Frontend** · TypeScript · JavaScript · React · Ant Design
 
-**Backend** · Go · Gin · Java · PostgreSQL · MySQL
+**Backend** · Go · Gin · Java · PostgreSQL
 
-**Tooling** · Rsbuild · Rspack · pnpm · mise · Docker · Git
+**Tooling** · Rsbuild · Rspack · pnpm · mise · Docker
 
 [AURORA Admin](https://github.com/hasnum-stack/aurora-admin) — Full-stack workspace
